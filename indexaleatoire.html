@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css"><script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">
+		Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">
+		Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">
+		Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">
+		YouTube</a></li>
+    </ul> 
+  </nav>
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script><link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+
+
+
+    <title>Lecteur MP3 avec Playlist</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f0f0f0;
+
+            text-align: center;
+
+            padding: 50px;
+
+        }
+
+        #audioPlayer {
+
+            width: 65%;
+
+            margin-bottom: 20px;
+
+        }
+
+        #playlist {
+
+            list-style: none;
+
+            padding: 0;
+
+        }
+
+        #playlist li {
+
+            padding: 5px;
+
+            cursor: pointer;
+
+        }
+
+        #playlist li:hover {
+
+            background-color: #ddd;
+
+        }
+
+        #playlist .current-song {
+
+            background-color: #ccc;
+
+        }
+
+    </style>
+
+
+
+</head>
+
+<body onmousedown="return false" onselectstart="return false">
+
+
+
+    <h1>Mon lecteur coder en html MP3 avec Playlist </h1>
+
+	<h2>CTRL + S pour enregistrer la page pour avoir le code sans pub.</h2>
+
+<table border="10" width="100%" bordercolorlight="#FF0000" cellspacing="3" cellpadding="3" bordercolordark="#FFFF00">
+
+	<tr>
+
+		<td align="center"><a href="indexensuivant.html">
+
+		<img border="0" src="indexensuivant.gif" width="850" height="100"></a></td>
+
+		<td align="center"><a href="indexaleatoire.html">
+
+		<img border="0" src="indexaleatoire.gif" width="850" height="100"></a></td>
+
+	</tr>
+
+</table>
+
+
+
+    
+
+<audio id="audioPlayer" controls>
+
+        <source src="mp3/AHA-Take-On-Me.mp3" type="audio/mpeg">
+
+</audio>
+
+    <ul id="playlist">
+
+    
+        <li class="current-song" data-src="mp3/AHA-Take-On-Me.mp3">
+		AHA-Take-On-Me</li>
+
+        <li data-src="mp3/A-Himitsu-Two-Places.mp3">A-Himitsu-Two-Places</li>
+
+        <li data-src="mp3/Alain-chamfort-Manureva.mp3">Alain-chamfort-Manureva</li>
+
+        <li data-src="mp3/Alan-Walker-K-391-Tungevaag-Mangoo-PLAY-Meddus-Remix-.mp3">
+		Alan-Walker-K-391-Tungevaag-Mangoo-PLAY-Meddus-Remix-</li>
+
+        <li data-src="mp3/Allo-Elisa.mp3"> Allo-Elisa </li>
+
+        <li data-src="mp3/ARMIN-VAN-BUUREN-VINI-VICI-Prague-2016.mp3">
+		ARMIN-VAN-BUUREN-VINI-VICI-Prague-2016</li>
+
+        <li data-src="mp3/Avenged-Sevenfold-Natural-Born-Killer.mp3">
+		Avenged-Sevenfold-Natural-Born-Killer</li>
+
+        <li data-src="mp3/Avril-Lavigne-Sk8er-Boi-[mp3clan].mp3">
+		Avril-Lavigne-Sk8er-Boi</li>
+
+        <li data-src="mp3/Baby-Boy-metal-cover-by-Leo-Moracchioli-feat-Lillian.mp3">
+		Baby-Boy-metal-cover-by-Leo-Moracchioli-feat-Lillian</li>
+
+        <li data-src="mp3/BABYMETAL-PA-PA-YA-feat-FHERO- OFFICIAL.mp3">
+		BABYMETAL-PA-PA-YA-OFFICIAL</li>
+
+        <li data-src="mp3/Baccara-Yes-Sir-Can-Boogie.mp3">
+		Baccara-Yes-Sir-Can-Boogie</li>
+
+        <li data-src="mp3/Beegees-Tragedy.mp3">Beegees-Tragedy</li>
+
+        <li data-src="mp3/BeeMP3.mp3">BeeMP3-Telechargements-de-musique</li>
+
+        <li data-src="mp3/Billy-Joel-Hush.mp3">Billy-Joel-Hush</li>
+
+        <li data-src="mp3/Bonnie-tyler-It's-a-heartache.mp3">
+		Bonnie-tyler-It&#39;s-a-heartache</li>
+
+        <li data-src="mp3/Boys-Town-Gang-Can't-Take-My-Eyes-Of-You.mp3">
+		Boys-Town-Gang-Can&#39;t-Take-My-Eyes-Of-You</li>
+
+        <li data-src="mp3/Bronski-beat-Smalltown-boy.mp3">
+		Bronski-beat-Smalltown-boy</li>
+
+        <li data-src="mp3/Canon_Reach_into_the_Night_Instrumental_.mp3">
+		Canon_Reach_into_the_Night_Instrumental</li>
+
+        <li data-src="mp3/Can't-Be-Touched-.mp3">Can&#39;t-Be-Touched</li>
+
+        <li data-src="mp3/Claude-Francois-Eloise.mp3">Claude-Francois-Eloise</li>
+
+        <li data-src="mp3/Claude-Francois-J'attendrai.mp3">
+		Claude-Francois-J&#39;attendrai</li>
+
+        <li data-src="mp3/Dance-Monkey-metal-cover-by-Leo-Moracchioli-feat-Rabea-Hannah.mp3">
+		Dance-Monkey-metal-Moracchioli</li>
+
+        <li data-src="mp3/Daniel-Lavoie-avec-Patrick-Fiori-Garou-Belle.mp3">
+		Daniel-Lavoie-avec-Patrick-Fiori-Garou-Belle</li>
+
+        <li data-src="mp3/Daniel-lavoie-Ils-s'aiment.mp3">
+		Daniel-lavoie-Ils-s&#39;aiment</li>
+
+        <li data-src="mp3/Demi-Lovato-Heart-Attack-Rock-Version-HiphopMoodcom.mp3">
+		Demi-Lovato-Heart-Attack-Rock</li>
+
+        <li data-src="mp3/Diamond-Heart-Loki-80-DJ-Netmix.mp3">
+		Diamond-Heart-Loki-80-DJ-Netmix</li>
+
+        <li data-src="mp3/Diane-tell.mp3">Diane-tell-Si-j&#39;etais-un-homme</li>
+
+        <li data-src="mp3/Eagles-Hotel-California.mp3">Eagles-Hotel-California</li>
+
+        <li data-src="mp3/Elle.mp3">Elle</li>
+
+        <li data-src="mp3/Eminem_-_Its_Too_Late.mp3">Eminem_-_Its_Too_Late</li>
+
+        <li data-src="mp3/Eminem_-_Sing-A-Long_Feat_D12.mp3">
+		Eminem_Sing-Long_Feat_D12</li>
+
+        <li data-src="mp3/Eminem-No-Love-Feat-Lil-Wayne.mp3">
+		Eminem-No-Love-Feat-Lil-Wayne</li>
+
+        <li data-src="mp3/Evanescence-Bring-Me-To-Life.mp3">
+		Evanescence-Bring-Me-To-Life</li>
+
+        <li data-src="mp3/Falling-In-Reverse-Popular-Monster.mp3">
+		Falling-In-Reverse-Popular-Monster</li>
+
+        <li data-src="mp3/Felix-gray-La-gitane.mp3">Felix-gray-La-gitane</li>
+
+        <li data-src="mp3/Gerard-Lenorman-Michele.mp3">Gerard-Lenorman-Michele</li>
+
+        <li data-src="mp3/Guru-Josh-Project-Infinity-2008-Klaas-Vocal-Edit-Official-Video-HD.mp3">
+		Guru-Josh-Project-Infinity-2008</li>
+
+        <li data-src="mp3/henry-jackman-big-daddy-kills.mp3">
+		henry-jackman-big-daddy-kills</li>
+
+        <li data-src="mp3/Into-The-Night-Full-Original-Theme-192kbit_AAC.mp3">
+		Into-The-Night-Full-Original-Theme-192kbit_AAC</li>
+
+        <li data-src="mp3/Ixxel-Drop-the-Beat.mp3">Ixxel-Drop-the-Beat</li>
+
+        <li data-src="mp3/Jeanette-Porque_te_vas.mp3">Jeanette-Porque_te_vas</li>
+
+        <li data-src="mp3/Les-Poppys-Non-Non-Rien-N-a-Change.mp3">
+		Les-Poppys-Non-Non-Rien-N-a-Change</li>
+
+        <li data-src="mp3/Lettre-a-Helene.mp3">Lettre-a-Helene</li>
+
+        <li data-src="mp3/Linkin_Park_-_Numb_Qoretcom.mp3">
+		Linkin_Park_Numb_Qoretcom</li>
+
+        <li data-src="mp3/Linkin-Park-Eminem-Falling-In-Reverse.mp3">
+		Linkin-Park-Eminem-Falling-In-Reverse</li>
+
+        <li data-src="mp3/Metallica-Nothing-Else-Matters-Official-Music.mp3">
+		Metallica-Nothing-Else-Matters-Official-Music</li>
+
+        <li data-src="mp3/Nightwish-The-Phantom-Of-The-Opera-feat-Floor-Jansen-Henk-Poort-Live.mp3">
+		Nightwish-The-Phantom-Of-The-Opera-feat-Floor-Jansen-Henk-Poort-Live</li>
+
+        <li data-src="mp3/Popcorn-song-goes-metal.mp3">Popcorn-song-goes-metal</li>
+
+        <li data-src="mp3/QMc_Into_The_Night_Instrumental_.mp3">
+		QMc_Into_The_Night_Instrumental_</li>
+
+        <li data-src="mp3/RiveR_-_RiveR_Solo_djlistnet.mp3">
+		RiveR_-_RiveR_Solo_djlistnet</li>
+
+        <li data-src="mp3/Runaway.mp3">Runaway</li>
+
+        <li data-src="mp3/Safri-Duo-Played-A-Live.mp3">Safri-Duo-Played-A-Live</li>
+
+        <li data-src="mp3/Sheet-Music-Boss-Rush-E.mp3">Sheet-Music-Boss-Rush-E</li>
+
+        <li data-src="mp3/Toto-Africa-metal-cover-by-Leo-Moracchioli-feat-Rabea-Hannah.mp3">
+		Toto-Africa-metal-cover-by-Leo-Moracchioli-feat-Rabea-Hannah</li>
+
+        <li data-src="mp3/Two-Steps-From-Hell-Archangel-JeniPlaya-remix.mp3">
+		Two-Steps-From-Hell-Archangel-JeniPlaya-remix</li>
+
+        <li data-src="mp3/U2-1.mp3">U2-1</li>
+
+        <li data-src="mp3/Unstoppable.mp3">Unstoppable</li>
+
+        <li data-src="mp3/What-You're-Proposing.mp3">What-You&#39;re-Proposing</li>
+
+
+
+
+
+    </ul>
+
+
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", function() {
+
+        var audioPlayer = document.getElementById('audioPlayer');
+
+        var playlist = document.getElementById('playlist');
+
+        var tracks = playlist.getElementsByTagName('li');
+
+        var currentTrack = 0;
+
+
+
+        function loadTrack(index) {
+
+            var track = tracks[index];
+
+            audioPlayer.src = track.getAttribute('data-src');
+
+            audioPlayer.play();
+
+            updatePlaylist(index);
+
+        }
+
+
+
+        function updatePlaylist(index) {
+
+            for (var i = 0; i < tracks.length; i++) {
+
+                tracks[i].classList.remove('current-song');
+
+            }
+
+            tracks[index].classList.add('current-song');
+
+        }
+
+
+
+        function getRandomTrack() {
+
+            return Math.floor(Math.random() * tracks.length);
+
+        }
+
+
+
+        for (var i = 0; i < tracks.length; i++) {
+
+            tracks[i].addEventListener('click', function() {
+
+                currentTrack = Array.prototype.indexOf.call(tracks, this);
+
+                loadTrack(currentTrack);
+
+            });
+
+        }
+
+
+
+        audioPlayer.addEventListener('ended', function() {
+
+            currentTrack = getRandomTrack();
+
+            loadTrack(currentTrack);
+
+        });
+
+
+
+        loadTrack(currentTrack);
+
+    });
+
+</script>
+
+    
+
+<!-- Lecture aleatoire de fond de pages -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+const images = [
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/01fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/02fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/03fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/04fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/05fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/06fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/07fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/08fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/09fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/10fond.jpg")',
+
+];
+function changeBackground() {
+const randomIndex = Math.floor(Math.random() * images.length);
+document.body.style.backgroundImage = images[randomIndex];
+}
+changeBackground(); // Changer l'image de fond au chargement
+setInterval(changeBackground, 3000); // Changer l'image de fond toutes les 15 secondes
+});
+</script>
+ 
+</body>
+</html>
+
